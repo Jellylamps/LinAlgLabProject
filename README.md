@@ -13,7 +13,7 @@ Keeping only the first k pieces needs k(m + n + 1) numbers
 instead of mn. The Eckart-Young theorem says no other choice of
 k pieces gives a smaller error.
 ## Results
-1. **[Storage vs. quality.]** The same rank can behave differently depending on the image as while a 10$ relative error threshold allows the camera image to be stored 13-14x more efficiently, the text image reaches the same threshold at only around an 8x smaller compression ratio.
+1. **[Storage vs. quality.]** The same rank can behave differently depending on the image as such as how a 10% relative error threshold allows the camera image to be stored 13-14x more efficiently, but the text image reaches the same threshold at only around an 8x smaller compression ratio.
 ![Error vs. compression](figures/error_vs_ratio.png)
 2. **SVD liked the image at 0 deg rotation the most.** Any nonmultiple of 90 degree rotation explodes the k necessary to preserve the image. Local minima generally appear on 10 and especially 30 degree intervals, although angles near 45 are the worst overall
 ![Same stripes, different angles](figures/angles.png)
