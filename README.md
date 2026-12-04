@@ -19,8 +19,8 @@ k pieces gives a smaller error.
 ![Same stripes, different angles](figures/angles.png)
 ## Limitations
 - Even though our calculated error may be small, it may not reflect visually to the human eye. This is exemplified in Notebook 3 (Milestone 3) where our 800x5233 image can be as low as k = 19 to be limited to 10% distortion, but the image was considerably blurry to us. Instead, we preferred the look of the image at k = 50 where the compression maintained the visual integrity of the image.
-## How to run it
 - We also found that text images are more difficult to compress efficiently compared to picture images because text relies on sharp, high-contrast details. SVD struggles to compress these edges and needs a higher rank to keep it readable.
+## How to run it
 Open any notebook in `notebooks/`, click "Open in Colab", then
 Runtime -> Run all. Our functions are in `src/compress.py`.
 ## Data and references
